@@ -99,3 +99,13 @@ ab-test/
 compositions/
 video-6-2-patched/
 claude-design-hyperframes-video/
+
+# Root-level composition project media (large binaries, personal content)
+/presenter.mp4
+/presenter_sparse.mp4
+/audio-clean.mp3
+/audio-clean.wav
+/video interview question upcoming.mov
+/thumb_face.jpg
+/.thumbnails/
+/.waveform-cache/

@@ -1,0 +1,193 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  background: #0a0a0a;
+  font-family: Arial, sans-serif;
+}
+
+/* Bright orange/red gradient background */
+#bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #1a0a00 0%, #0f0a00 40%, #0a0a0a 100%);
+}
+
+/* Diagonal color block — energetic yellow-orange */
+#color-block {
+  position: absolute;
+  left: -60px; top: -60px;
+  width: 680px; height: 500px;
+  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  transform: skewX(-8deg) skewY(-2deg);
+  opacity: 0.12;
+  border-radius: 8px;
+}
+
+/* Face — left, taking full height */
+#face-wrap {
+  position: absolute;
+  left: 0; top: 0;
+  width: 560px; height: 720px;
+  overflow: hidden;
+}
+
+#face {
+  width: 560px; height: 720px;
+  object-fit: cover;
+  object-position: center top;
+  filter: brightness(1.05) contrast(1.08) saturate(1.15);
+}
+
+/* Gradient mask — right edge of face fades to dark */
+#face-fade {
+  position: absolute;
+  left: 0; top: 0;
+  width: 560px; height: 720px;
+  background: linear-gradient(90deg, transparent 45%, #0a0a0a 100%);
+}
+
+/* Bottom fade on face */
+#face-fade-bottom {
+  position: absolute;
+  left: 0; bottom: 0;
+  width: 560px; height: 200px;
+  background: linear-gradient(180deg, transparent, rgba(10,10,10,0.9));
+}
+
+/* Right panel */
+#right {
+  position: absolute;
+  right: 0; top: 0;
+  width: 740px; height: 720px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 64px 60px 40px;
+  gap: 0;
+}
+
+/* "NOBODY TEACHES" shock line */
+#shock {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #ef4444;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  background: rgba(239,68,68,0.1);
+  border-left: 4px solid #ef4444;
+  padding: 8px 16px;
+  margin-bottom: 24px;
+  width: fit-content;
+}
+
+/* Big number */
+#big-num {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 160px;
+  font-weight: 900;
+  color: #f59e0b;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-shadow: 0 0 80px rgba(245,158,11,0.4);
+  margin-bottom: -8px;
+}
+
+/* Interview questions label */
+#iq-label {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+/* Subtitle */
+#sub {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  color: #666;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 36px;
+}
+
+/* Bottom row */
+#bottom-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.tag {
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  color: #f59e0b;
+  border: 1px solid rgba(245,158,11,0.4);
+  padding: 7px 14px;
+  letter-spacing: 0.06em;
+}
+
+#year {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 18px;
+  color: #333;
+  margin-left: auto;
+  letter-spacing: 0.1em;
+}
+
+/* Accent line top */
+#accent-top {
+  position: absolute;
+  top: 0; right: 0;
+  width: 740px; height: 4px;
+  background: linear-gradient(90deg, transparent, #f59e0b, #ef4444);
+}
+
+/* Accent line bottom */
+#accent-bottom {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 740px; height: 4px;
+  background: linear-gradient(90deg, transparent, #3b82f6);
+}
+</style>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="color-block"></div>
+
+  <div id="face-wrap">
+    <img id="face" src="thumb_face.jpg" />
+    <div id="face-fade"></div>
+    <div id="face-fade-bottom"></div>
+  </div>
+
+  <div id="accent-top"></div>
+  <div id="accent-bottom"></div>
+
+  <div id="right">
+    <div id="shock">⚠ They're asking THIS now</div>
+    <div id="big-num">3</div>
+    <div id="iq-label">Interview<br>Questions</div>
+    <div id="sub">Data Engineering · 2026</div>
+    <div id="bottom-row">
+      <span class="tag">Vector DB</span>
+      <span class="tag">RAG</span>
+      <span class="tag">LLMs</span>
+      <span id="year">2026</span>
+    </div>
+  </div>
+</body>
+</html>

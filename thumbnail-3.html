@@ -1,0 +1,229 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  background: #020408;
+  font-family: Arial, sans-serif;
+}
+
+/* Deep dark with teal/cyan accent */
+#bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, #041420 0%, #020408 60%);
+}
+
+/* Subtle circuit-board pattern */
+#bg-lines {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(20,184,166,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20,184,166,0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Big teal glow behind face */
+#glow-face {
+  position: absolute;
+  right: 80px; top: 50%;
+  transform: translateY(-50%);
+  width: 520px; height: 520px;
+  background: radial-gradient(circle, rgba(20,184,166,0.18) 0%, transparent 65%);
+}
+
+/* Face - circular crop, right side */
+#face-circle-wrap {
+  position: absolute;
+  right: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(20,184,166,0.5);
+  box-shadow:
+    0 0 0 8px rgba(20,184,166,0.08),
+    0 0 60px rgba(20,184,166,0.25);
+}
+
+#face {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 10%;
+  filter: brightness(1.0) contrast(1.06) saturate(1.05);
+}
+
+/* Left content */
+#content {
+  position: absolute;
+  left: 52px; top: 0;
+  width: 700px; height: 720px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0;
+}
+
+/* Top tag */
+#top-tag {
+  font-family: 'Courier New', monospace;
+  font-size: 16px;
+  color: #14b8a6;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#tag-dot {
+  width: 6px; height: 6px;
+  background: #14b8a6;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #14b8a6;
+}
+
+/* INTERVIEW bold */
+#word-1 {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 96px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.5);
+}
+
+/* QUESTIONS in teal outline */
+#word-2 {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 96px;
+  font-weight: 900;
+  color: transparent;
+  -webkit-text-stroke: 2px #14b8a6;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0 60px rgba(20,184,166,0.3);
+  margin-bottom: 32px;
+}
+
+/* Teal accent bar */
+#bar {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #14b8a6, transparent);
+  margin-bottom: 28px;
+}
+
+/* Description line */
+#desc {
+  font-family: Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #4a5568;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  max-width: 580px;
+  margin-bottom: 36px;
+}
+
+#desc strong {
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+/* Bottom stat cards */
+#stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat {
+  background: rgba(20,184,166,0.05);
+  border: 1px solid rgba(20,184,166,0.2);
+  border-radius: 4px;
+  padding: 12px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-num {
+  font-family: 'Arial Black', sans-serif;
+  font-size: 28px;
+  font-weight: 900;
+  color: #14b8a6;
+  line-height: 1;
+}
+
+.stat-label {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #4a5568;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Year watermark */
+#watermark {
+  position: absolute;
+  bottom: 28px;
+  left: 52px;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  color: #1e293b;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+</style>
+</head>
+<body>
+  <div id="bg"></div>
+  <div id="bg-lines"></div>
+  <div id="glow-face"></div>
+
+  <div id="face-circle-wrap">
+    <img id="face" src="thumb_face.jpg" />
+  </div>
+
+  <div id="content">
+    <div id="top-tag">
+      <div id="tag-dot"></div>
+      Data Engineering · 2026
+    </div>
+    <div id="word-1">INTERVIEW</div>
+    <div id="word-2">QUESTIONS</div>
+    <div id="bar"></div>
+    <div id="desc">
+      The <strong>NEW patterns</strong> being asked in 2026 —<br>
+      Vector DB · RAG · LLM Infrastructure
+    </div>
+    <div id="stats">
+      <div class="stat">
+        <div class="stat-num">#1</div>
+        <div class="stat-label">Gen AI & LLM</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Key Topics</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2026</div>
+        <div class="stat-label">Updated</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="watermark">@zafar.imammm</div>
+</body>
+</html>
