@@ -41,54 +41,997 @@
     <script>
       (function () {
         const TRANSCRIPT = [
-          { text: "We", start: 0.119, end: 0.259 },
-          { text: "asked", start: 0.319, end: 0.479 },
-          { text: "what", start: 0.519, end: 0.659 },
-          { text: "you", start: 0.699, end: 0.819 },
-          { text: "needed.", start: 0.859, end: 1.819 },
-          { text: "Forty-seven", start: 1.86, end: 2.299 },
-          { text: "percent", start: 2.399, end: 2.679 },
-          { text: "of", start: 2.7, end: 2.799 },
-          { text: "you", start: 2.839, end: 2.939 },
-          { text: "said", start: 3.039, end: 3.179 },
-          { text: "motion", start: 3.24, end: 3.559 },
-          { text: "graphics,", start: 3.579, end: 4.599 },
-          { text: "sixty-two", start: 4.679, end: 5.179 },
-          { text: "percent", start: 5.299, end: 5.759 },
-          { text: "said", start: 5.859, end: 5.98 },
-          { text: "static", start: 6.079, end: 6.399 },
-          { text: "content", start: 6.46, end: 6.879 },
-          { text: "was", start: 6.92, end: 7.079 },
-          { text: "costing", start: 7.099, end: 7.48 },
-          { text: "you", start: 7.5, end: 7.579 },
-          { text: "attention,", start: 7.679, end: 8.659 },
-          { text: "and", start: 8.699, end: 8.86 },
-          { text: "three", start: 8.88, end: 9.06 },
-          { text: "out", start: 9.079, end: 9.18 },
-          { text: "of", start: 9.199, end: 9.34 },
-          { text: "four", start: 9.38, end: 9.799 },
-          { text: "said", start: 9.84, end: 10.0 },
-          { text: "you", start: 10.019, end: 10.159 },
-          { text: "know", start: 10.179, end: 10.36 },
-          { text: "the", start: 10.38, end: 10.42 },
-          { text: "look", start: 10.519, end: 10.699 },
-          { text: "you", start: 10.739, end: 10.859 },
-          { text: "want,", start: 10.98, end: 11.34 },
-          { text: "but", start: 11.359, end: 11.52 },
-          { text: "don't", start: 11.56, end: 11.779 },
-          { text: "have", start: 11.819, end: 11.94 },
-          { text: "the", start: 11.96, end: 12.06 },
-          { text: "editing", start: 12.079, end: 12.4 },
-          { text: "skills", start: 12.52, end: 12.859 },
-          { text: "to", start: 12.88, end: 13.0 },
-          { text: "get", start: 13.019, end: 13.18 },
-          { text: "there.", start: 13.22, end: 14.22 },
-          { text: "So", start: 14.239, end: 14.399 },
-          { text: "we", start: 14.42, end: 14.52 },
-          { text: "built", start: 14.619, end: 14.88 },
-          { text: "Editor", start: 15.079, end: 15.42 },
-          { text: "Agent.", start: 15.619, end: 16.02 },
-        ];
+            {
+              "text": "As",
+              "start": 0.17,
+              "end": 0.36
+            },
+            {
+              "text": "of",
+              "start": 0.36,
+              "end": 0.72
+            },
+            {
+              "text": "2026,",
+              "start": 0.72,
+              "end": 3.19
+            },
+            {
+              "text": "the",
+              "start": 3.38,
+              "end": 3.55
+            },
+            {
+              "text": "data",
+              "start": 3.55,
+              "end": 3.91
+            },
+            {
+              "text": "engineering",
+              "start": 3.91,
+              "end": 4.91
+            },
+            {
+              "text": "interview",
+              "start": 4.91,
+              "end": 5.73
+            },
+            {
+              "text": "question",
+              "start": 5.73,
+              "end": 6.48
+            },
+            {
+              "text": "landscape",
+              "start": 6.48,
+              "end": 7.47
+            },
+            {
+              "text": "has",
+              "start": 7.52,
+              "end": 8.49
+            },
+            {
+              "text": "changed",
+              "start": 8.66,
+              "end": 8.99
+            },
+            {
+              "text": "quite",
+              "start": 9.65,
+              "end": 9.95
+            },
+            {
+              "text": "a",
+              "start": 9.95,
+              "end": 10.14
+            },
+            {
+              "text": "lot.",
+              "start": 10.14,
+              "end": 11.06
+            },
+            {
+              "text": "While",
+              "start": 11.23,
+              "end": 11.39
+            },
+            {
+              "text": "the",
+              "start": 11.39,
+              "end": 11.59
+            },
+            {
+              "text": "classic",
+              "start": 11.59,
+              "end": 12.04
+            },
+            {
+              "text": "question",
+              "start": 12.04,
+              "end": 12.59
+            },
+            {
+              "text": "about",
+              "start": 12.59,
+              "end": 12.9
+            },
+            {
+              "text": "SQL,",
+              "start": 13.12,
+              "end": 13.25
+            },
+            {
+              "text": "their",
+              "start": 13.25,
+              "end": 13.58
+            },
+            {
+              "text": "optimization",
+              "start": 13.58,
+              "end": 14.23
+            },
+            {
+              "text": "and",
+              "start": 14.44,
+              "end": 14.58
+            },
+            {
+              "text": "PySpark",
+              "start": 14.58,
+              "end": 15.04
+            },
+            {
+              "text": "optimization",
+              "start": 15.04,
+              "end": 15.92
+            },
+            {
+              "text": "still",
+              "start": 15.92,
+              "end": 16.1
+            },
+            {
+              "text": "exists",
+              "start": 16.41,
+              "end": 16.89
+            },
+            {
+              "text": "to",
+              "start": 16.89,
+              "end": 17.12
+            },
+            {
+              "text": "this",
+              "start": 17.12,
+              "end": 17.56
+            },
+            {
+              "text": "day,",
+              "start": 17.56,
+              "end": 18.08
+            },
+            {
+              "text": "they",
+              "start": 18.35,
+              "end": 18.75
+            },
+            {
+              "text": "are",
+              "start": 18.75,
+              "end": 19.16
+            },
+            {
+              "text": "replaced",
+              "start": 19.25,
+              "end": 20.49
+            },
+            {
+              "text": "by",
+              "start": 20.49,
+              "end": 20.8
+            },
+            {
+              "text": "questions",
+              "start": 20.8,
+              "end": 22.23
+            },
+            {
+              "text": "that",
+              "start": 22.23,
+              "end": 22.86
+            },
+            {
+              "text": "treats",
+              "start": 22.86,
+              "end": 23.71
+            },
+            {
+              "text": "data",
+              "start": 23.8,
+              "end": 24.44
+            },
+            {
+              "text": "as",
+              "start": 24.44,
+              "end": 24.72
+            },
+            {
+              "text": "a",
+              "start": 24.9,
+              "end": 24.91
+            },
+            {
+              "text": "product",
+              "start": 24.91,
+              "end": 26.02
+            },
+            {
+              "text": "and",
+              "start": 26.02,
+              "end": 26.44
+            },
+            {
+              "text": "an",
+              "start": 26.56,
+              "end": 26.85
+            },
+            {
+              "text": "AI",
+              "start": 27.02,
+              "end": 27.14
+            },
+            {
+              "text": "fuel",
+              "start": 27.14,
+              "end": 27.72
+            },
+            {
+              "text": "source.",
+              "start": 27.89,
+              "end": 28.71
+            },
+            {
+              "text": "So",
+              "start": 28.89,
+              "end": 28.96
+            },
+            {
+              "text": "the",
+              "start": 28.96,
+              "end": 29.33
+            },
+            {
+              "text": "top",
+              "start": 29.33,
+              "end": 29.68
+            },
+            {
+              "text": "category",
+              "start": 29.69,
+              "end": 30.68
+            },
+            {
+              "text": "for",
+              "start": 30.84,
+              "end": 31.05
+            },
+            {
+              "text": "it",
+              "start": 31.05,
+              "end": 31.29
+            },
+            {
+              "text": "is",
+              "start": 31.29,
+              "end": 31.53
+            },
+            {
+              "text": "generative",
+              "start": 31.53,
+              "end": 32.75
+            },
+            {
+              "text": "AI",
+              "start": 32.75,
+              "end": 32.99
+            },
+            {
+              "text": "and",
+              "start": 32.99,
+              "end": 33.35
+            },
+            {
+              "text": "LLM",
+              "start": 33.36,
+              "end": 33.72
+            },
+            {
+              "text": "infrastructure.",
+              "start": 33.72,
+              "end": 35.58
+            },
+            {
+              "text": "So",
+              "start": 35.62,
+              "end": 35.8
+            },
+            {
+              "text": "the",
+              "start": 35.8,
+              "end": 36.13
+            },
+            {
+              "text": "question",
+              "start": 36.13,
+              "end": 37.03
+            },
+            {
+              "text": "often",
+              "start": 37.04,
+              "end": 37.6
+            },
+            {
+              "text": "comes",
+              "start": 37.7,
+              "end": 38.16
+            },
+            {
+              "text": "from",
+              "start": 38.16,
+              "end": 38.61
+            },
+            {
+              "text": "vector",
+              "start": 38.61,
+              "end": 39.27
+            },
+            {
+              "text": "database",
+              "start": 39.32,
+              "end": 40.19
+            },
+            {
+              "text": "strategy.",
+              "start": 40.19,
+              "end": 41.48
+            },
+            {
+              "text": "They",
+              "start": 41.66,
+              "end": 41.89
+            },
+            {
+              "text": "would",
+              "start": 41.89,
+              "end": 42.4
+            },
+            {
+              "text": "ask",
+              "start": 42.4,
+              "end": 42.72
+            },
+            {
+              "text": "you",
+              "start": 42.72,
+              "end": 43.03
+            },
+            {
+              "text": "how",
+              "start": 43.03,
+              "end": 43.32
+            },
+            {
+              "text": "do",
+              "start": 43.32,
+              "end": 43.6
+            },
+            {
+              "text": "you",
+              "start": 43.6,
+              "end": 43.85
+            },
+            {
+              "text": "choose",
+              "start": 43.96,
+              "end": 44.4
+            },
+            {
+              "text": "between",
+              "start": 44.49,
+              "end": 45.17
+            },
+            {
+              "text": "a",
+              "start": 45.22,
+              "end": 45.31
+            },
+            {
+              "text": "dedicated",
+              "start": 45.31,
+              "end": 46.25
+            },
+            {
+              "text": "vector",
+              "start": 46.25,
+              "end": 46.52
+            },
+            {
+              "text": "DB",
+              "start": 46.91,
+              "end": 47.01
+            },
+            {
+              "text": "like",
+              "start": 47.18,
+              "end": 47.49
+            },
+            {
+              "text": "pinecon",
+              "start": 47.49,
+              "end": 48.21
+            },
+            {
+              "text": "or",
+              "start": 48.21,
+              "end": 48.41
+            },
+            {
+              "text": "millivars",
+              "start": 48.41,
+              "end": 49.32
+            },
+            {
+              "text": "versus",
+              "start": 49.61,
+              "end": 50.23
+            },
+            {
+              "text": "a",
+              "start": 50.23,
+              "end": 50.36
+            },
+            {
+              "text": "vector",
+              "start": 50.36,
+              "end": 51.17
+            },
+            {
+              "text": "enabled",
+              "start": 51.55,
+              "end": 52.11
+            },
+            {
+              "text": "relational",
+              "start": 52.11,
+              "end": 53.45
+            },
+            {
+              "text": "DB",
+              "start": 53.45,
+              "end": 53.71
+            },
+            {
+              "text": "like",
+              "start": 53.71,
+              "end": 54.23
+            },
+            {
+              "text": "PG-Vector,",
+              "start": 54.24,
+              "end": 55.68
+            },
+            {
+              "text": "specifically",
+              "start": 55.68,
+              "end": 56.91
+            },
+            {
+              "text": "for",
+              "start": 57.63,
+              "end": 57.7
+            },
+            {
+              "text": "a",
+              "start": 57.7,
+              "end": 57.83
+            },
+            {
+              "text": "rag",
+              "start": 57.83,
+              "end": 58.23
+            },
+            {
+              "text": "application.",
+              "start": 58.23,
+              "end": 59.91
+            },
+            {
+              "text": "Now",
+              "start": 60.37,
+              "end": 60.44
+            },
+            {
+              "text": "they",
+              "start": 60.44,
+              "end": 60.76
+            },
+            {
+              "text": "often",
+              "start": 60.77,
+              "end": 61.16
+            },
+            {
+              "text": "ask",
+              "start": 61.18,
+              "end": 61.42
+            },
+            {
+              "text": "question",
+              "start": 61.42,
+              "end": 62.04
+            },
+            {
+              "text": "related",
+              "start": 62.31,
+              "end": 62.58
+            },
+            {
+              "text": "to",
+              "start": 62.68,
+              "end": 62.81
+            },
+            {
+              "text": "data",
+              "start": 62.81,
+              "end": 63.11
+            },
+            {
+              "text": "for",
+              "start": 63.14,
+              "end": 63.37
+            },
+            {
+              "text": "LLMs.",
+              "start": 63.37,
+              "end": 64
+            },
+            {
+              "text": "They",
+              "start": 64.17,
+              "end": 64.27
+            },
+            {
+              "text": "would",
+              "start": 64.27,
+              "end": 64.61
+            },
+            {
+              "text": "ask",
+              "start": 64.61,
+              "end": 64.81
+            },
+            {
+              "text": "you",
+              "start": 64.81,
+              "end": 65.01
+            },
+            {
+              "text": "how",
+              "start": 65.01,
+              "end": 65.2
+            },
+            {
+              "text": "would",
+              "start": 65.21,
+              "end": 65.55
+            },
+            {
+              "text": "you",
+              "start": 65.55,
+              "end": 65.75
+            },
+            {
+              "text": "design",
+              "start": 66.11,
+              "end": 66.16
+            },
+            {
+              "text": "a",
+              "start": 66.16,
+              "end": 66.22
+            },
+            {
+              "text": "pipeline",
+              "start": 66.22,
+              "end": 66.76
+            },
+            {
+              "text": "to",
+              "start": 66.76,
+              "end": 66.89
+            },
+            {
+              "text": "handle",
+              "start": 66.89,
+              "end": 67.19
+            },
+            {
+              "text": "multimodal",
+              "start": 67.38,
+              "end": 67.91
+            },
+            {
+              "text": "data.",
+              "start": 67.97,
+              "end": 68.52
+            },
+            {
+              "text": "For",
+              "start": 68.7,
+              "end": 68.92
+            },
+            {
+              "text": "example,",
+              "start": 68.92,
+              "end": 70.11
+            },
+            {
+              "text": "text",
+              "start": 70.63,
+              "end": 70.64
+            },
+            {
+              "text": "PDF",
+              "start": 70.64,
+              "end": 71.04
+            },
+            {
+              "text": "images",
+              "start": 71.04,
+              "end": 71.69
+            },
+            {
+              "text": "for",
+              "start": 71.9,
+              "end": 72.21
+            },
+            {
+              "text": "an",
+              "start": 72.26,
+              "end": 72.5
+            },
+            {
+              "text": "LLM",
+              "start": 72.5,
+              "end": 72.89
+            },
+            {
+              "text": "embedding",
+              "start": 72.89,
+              "end": 73.66
+            },
+            {
+              "text": "service.",
+              "start": 74.22,
+              "end": 75.45
+            },
+            {
+              "text": "The",
+              "start": 75.52,
+              "end": 75.7
+            },
+            {
+              "text": "third",
+              "start": 75.7,
+              "end": 76.08
+            },
+            {
+              "text": "topic",
+              "start": 76.08,
+              "end": 76.44
+            },
+            {
+              "text": "would",
+              "start": 76.45,
+              "end": 76.84
+            },
+            {
+              "text": "be",
+              "start": 76.84,
+              "end": 76.99
+            },
+            {
+              "text": "chunking",
+              "start": 76.99,
+              "end": 77.59
+            },
+            {
+              "text": "and",
+              "start": 77.6,
+              "end": 77.81
+            },
+            {
+              "text": "context.",
+              "start": 77.81,
+              "end": 78.6
+            },
+            {
+              "text": "So",
+              "start": 78.64,
+              "end": 78.75
+            },
+            {
+              "text": "here",
+              "start": 78.78,
+              "end": 79.08
+            },
+            {
+              "text": "they",
+              "start": 79.08,
+              "end": 79.39
+            },
+            {
+              "text": "would",
+              "start": 79.39,
+              "end": 79.8
+            },
+            {
+              "text": "ask",
+              "start": 79.81,
+              "end": 80.05
+            },
+            {
+              "text": "what",
+              "start": 80.05,
+              "end": 80.37
+            },
+            {
+              "text": "would",
+              "start": 80.71,
+              "end": 80.78
+            },
+            {
+              "text": "be",
+              "start": 80.78,
+              "end": 80.94
+            },
+            {
+              "text": "your",
+              "start": 80.94,
+              "end": 81.26
+            },
+            {
+              "text": "strategy",
+              "start": 81.26,
+              "end": 81.77
+            },
+            {
+              "text": "for",
+              "start": 81.98,
+              "end": 82.15
+            },
+            {
+              "text": "semantic",
+              "start": 82.15,
+              "end": 82.8
+            },
+            {
+              "text": "chunking",
+              "start": 82.8,
+              "end": 83.45
+            },
+            {
+              "text": "of",
+              "start": 83.45,
+              "end": 83.6
+            },
+            {
+              "text": "unstructured",
+              "start": 83.6,
+              "end": 84.64
+            },
+            {
+              "text": "data",
+              "start": 84.85,
+              "end": 85.05
+            },
+            {
+              "text": "to",
+              "start": 85.05,
+              "end": 85.23
+            },
+            {
+              "text": "minimize",
+              "start": 85.23,
+              "end": 85.97
+            },
+            {
+              "text": "noise",
+              "start": 85.97,
+              "end": 86.45
+            },
+            {
+              "text": "in",
+              "start": 86.45,
+              "end": 86.63
+            },
+            {
+              "text": "a",
+              "start": 86.63,
+              "end": 86.8
+            },
+            {
+              "text": "rag",
+              "start": 86.8,
+              "end": 87
+            },
+            {
+              "text": "system.",
+              "start": 87,
+              "end": 87.86
+            },
+            {
+              "text": "So",
+              "start": 87.94,
+              "end": 88.01
+            },
+            {
+              "text": "there",
+              "start": 88.08,
+              "end": 88.33
+            },
+            {
+              "text": "you",
+              "start": 88.33,
+              "end": 88.51
+            },
+            {
+              "text": "go",
+              "start": 88.51,
+              "end": 88.63
+            },
+            {
+              "text": "guys,",
+              "start": 88.63,
+              "end": 89
+            },
+            {
+              "text": "these",
+              "start": 89,
+              "end": 89.31
+            },
+            {
+              "text": "are",
+              "start": 89.31,
+              "end": 89.49
+            },
+            {
+              "text": "some",
+              "start": 89.49,
+              "end": 89.74
+            },
+            {
+              "text": "question",
+              "start": 90.01,
+              "end": 90.23
+            },
+            {
+              "text": "which",
+              "start": 90.23,
+              "end": 90.54
+            },
+            {
+              "text": "are",
+              "start": 90.54,
+              "end": 90.72
+            },
+            {
+              "text": "often",
+              "start": 90.72,
+              "end": 91.03
+            },
+            {
+              "text": "being",
+              "start": 91.03,
+              "end": 91.33
+            },
+            {
+              "text": "asked",
+              "start": 91.34,
+              "end": 91.65
+            },
+            {
+              "text": "nowadays.",
+              "start": 91.65,
+              "end": 92.4
+            },
+            {
+              "text": "I'll",
+              "start": 92.44,
+              "end": 92.77
+            },
+            {
+              "text": "come",
+              "start": 92.77,
+              "end": 93.14
+            },
+            {
+              "text": "up",
+              "start": 93.14,
+              "end": 93.33
+            },
+            {
+              "text": "with",
+              "start": 93.33,
+              "end": 93.72
+            },
+            {
+              "text": "new",
+              "start": 93.72,
+              "end": 94
+            },
+            {
+              "text": "interview",
+              "start": 94.51,
+              "end": 94.8
+            },
+            {
+              "text": "question",
+              "start": 94.88,
+              "end": 95.57
+            },
+            {
+              "text": "which",
+              "start": 95.78,
+              "end": 96.08
+            },
+            {
+              "text": "we",
+              "start": 96.08,
+              "end": 96.27
+            },
+            {
+              "text": "are",
+              "start": 96.27,
+              "end": 96.55
+            },
+            {
+              "text": "seeing",
+              "start": 96.55,
+              "end": 97.12
+            },
+            {
+              "text": "the",
+              "start": 97.12,
+              "end": 97.4
+            },
+            {
+              "text": "new",
+              "start": 97.4,
+              "end": 97.46
+            },
+            {
+              "text": "pattern",
+              "start": 98.09,
+              "end": 98.34
+            },
+            {
+              "text": "in",
+              "start": 98.34,
+              "end": 98.52
+            },
+            {
+              "text": "data",
+              "start": 98.52,
+              "end": 99
+            },
+            {
+              "text": "engineering",
+              "start": 99,
+              "end": 99.36
+            },
+            {
+              "text": "interviews.",
+              "start": 99.61,
+              "end": 100.43
+            },
+            {
+              "text": "Please",
+              "start": 100.48,
+              "end": 100.59
+            },
+            {
+              "text": "stay",
+              "start": 100.61,
+              "end": 100.72
+            },
+            {
+              "text": "tuned.",
+              "start": 100.72,
+              "end": 100.96
+            }
+          ];
         const tl = gsap.timeline({ paused: true });
 
         const captionBox = document.querySelector('[data-composition-id="captions"] #caption-box');
